@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>West Bengal Vocational Examination Result Portal 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:        #0b2545;
+      --navy-mid:    #13375e;
+      --navy-light:  #1a4d82;
+      --accent:      #c9963a;
+      --gold-light:  #f0d080;
+      --white:       #ffffff;
+      --off-white:   #f4f6f9;
+      --border:      #c5ccd8;
+      --text-dark:   #1a1e2e;
+      --text-mid:    #3d4a60;
+      --text-light:  #6b7a96;
+      --pass-green:  #1a6b3a;
+      --pass-bg:     #e8f5ee;
+      --shadow:      0 2px 16px rgba(11,37,69,.12);
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--off-white);
+      color: var(--text-dark);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── HEADER ─────────────────────────────────── */
+    header {
+      background: linear-gradient(160deg, #08203e 0%, var(--navy) 40%, var(--navy-mid) 100%);
+      color: var(--white);
+      padding: 0;
+      border-bottom: 4px solid var(--accent);
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 60px,
+        rgba(255,255,255,.015) 60px,
+        rgba(255,255,255,.015) 61px
+      );
+      pointer-events: none;
+    }
+
+    .header-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 28px 24px 22px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    /* Emblem */
+    .emblem-wrap { flex-shrink: 0; }
+    .emblem-wrap svg { display: block; filter: drop-shadow(0 2px 8px rgba(0,0,0,.35)); }
+
+    .header-text { flex: 1; }
+    .header-text .gov-line {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 13px;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      opacity: .85;
+      margin-bottom: 6px;
+    }
+    .header-text h1 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: clamp(18px, 3vw, 26px);
+      font-weight: 700;
+      line-height: 1.25;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .header-text .sub-dept {
+      font-size: 13px;
+      color: rgba(255,255,255,.7);
+      font-weight: 400;
+      letter-spacing: .4px;
+    }
+    .header-text .portal-badge {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 2px;
+    }
+
+    .header-date-bar {
+      background: rgba(0,0,0,.25);
+      border-top: 1px solid rgba(255,255,255,.08);
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 12.5px;
+      color: rgba(255,255,255,.75);
+      letter-spacing: .5px;
+    }
+    .header-date-bar strong { color: var(--gold-light); }
+
+    /* ── NAV STRIP ───────────────────────────────── */
+    .nav-strip {
+      background: var(--navy-light);
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    .nav-strip-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      gap: 0;
+    }
+    .nav-strip a {
+      color: rgba(255,255,255,.75);
+      text-decoration: none;
+      font-size: 12.5px;
+      padding: 10px 16px;
+      display: block;
+      border-right: 1px solid rgba(255,255,255,.1);
+      transition: background .15s, color .15s;
+      cursor: default;
+    }
+    .nav-strip a:hover, .nav-strip a.active {
+      background: rgba(255,255,255,.1);
+      color: #fff;
+    }
+
+    /* ── MAIN ─────────────────────────────────────── */
+    main {
+      flex: 1;
+      max-width: 1060px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 36px 24px 48px;
+    }
+
+    /* Section title */
+    .section-title {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .section-sub {
+      font-size: 13px;
+      color: var(--text-light);
+      margin-bottom: 24px;
+    }
+
+    /* ── FORM CARD ────────────────────────────────── */
+    .form-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      margin-bottom: 32px;
+    }
+    .form-card-header {
+      background: var(--navy);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .form-card-header .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .form-card-header span {
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: .4px;
+    }
+    .form-card-body { padding: 28px 28px 24px; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+    @media(max-width:600px){ .form-grid { grid-template-columns: 1fr; } }
+
+    .form-group label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-mid);
+      margin-bottom: 7px;
+      letter-spacing: .3px;
+      text-transform: uppercase;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 4px;
+      font-size: 14.5px;
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text-dark);
+      background: #fafbfd;
+      outline: none;
+      transition: border-color .18s, box-shadow .18s;
+    }
+    .form-group input:focus {
+      border-color: var(--navy-light);
+      box-shadow: 0 0 0 3px rgba(26,77,130,.12);
+      background: #fff;
+    }
+    .form-group input::placeholder { color: #aab3c4; }
+
+    .btn-get-result {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      padding: 13px 42px;
+      font-size: 14.5px;
+      font-weight: 600;
+      font-family: 'DM Sans', sans-serif;
+      border-radius: 4px;
+      cursor: pointer;
+      letter-spacing: .5px;
+      transition: background .2s, transform .1s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-get-result:hover { background: var(--navy-light); }
+    .btn-get-result:active { transform: scale(.98); }
+    .btn-get-result svg { flex-shrink: 0; }
+
+    .form-note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--text-light);
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+    .form-note strong { color: var(--text-mid); }
+
+    /* ── ERROR ─────────────────────────────────────── */
+    .error-box {
+      display: none;
+      background: #fff5f5;
+      border: 1px solid #f5c0c0;
+      border-left: 4px solid #d94040;
+      border-radius: 4px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: #8b1a1a;
+      margin-top: 16px;
+    }
+    .error-box.show { display: flex; align-items: center; gap: 10px; }
+
+    /* ── LOADER ────────────────────────────────────── */
+    .loader-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(11,37,69,.55);
+      backdrop-filter: blur(3px);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+    }
+    .loader-overlay.show { display: flex; }
+    .loader-box {
+      background: #fff;
+      border-radius: 8px;
+      padding: 40px 52px;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,.2);
+    }
+    .spinner {
+      width: 48px; height: 48px;
+      border: 4px solid var(--border);
+      border-top-color: var(--navy);
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+      margin: 0 auto 18px;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .loader-box p { font-size: 14px; color: var(--text-mid); font-weight: 500; }
+    .loader-box small { font-size: 12px; color: var(--text-light); display: block; margin-top: 4px; }
+
+    /* ── RESULT CARD ───────────────────────────────── */
+    .result-section {
+      display: none;
+      animation: fadeInUp .5s ease forwards;
+    }
+    .result-section.show { display: block; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0);    }
+    }
+
+    .result-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    /* Result header bar */
+    .result-card-header {
+      background: var(--navy);
+      padding: 16px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .result-card-header .rc-title {
+      color: #fff;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .result-card-header .rc-sub {
+      color: rgba(255,255,255,.65);
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    /* Print btn */
+    .btn-print {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 9px 20px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: 'DM Sans', sans-serif;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      transition: background .2s;
+    }
+    .btn-print:hover { background: #b8832a; }
+
+    /* Candidate block */
+    .candidate-block {
+      padding: 24px 28px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: flex-start;
+    }
+    .candidate-name {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .cand-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+      gap: 10px 28px;
+      flex: 1;
+    }
+    .cand-meta-item { font-size: 13px; color: var(--text-mid); }
+    .cand-meta-item span {
+      display: block;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+      color: var(--text-light);
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+    .cand-meta-item strong { color: var(--text-dark); font-weight: 600; font-size: 14px; }
+
+    /* Marksheet */
+    .marksheet-wrap { padding: 0 28px 24px; }
+    .marksheet-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--text-light);
+      font-weight: 700;
+      margin: 22px 0 10px;
+    }
+    .marksheet-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    .marksheet-table thead tr {
+      background: var(--navy);
+      color: #fff;
+    }
+    .marksheet-table thead th {
+      padding: 11px 14px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+    }
+    .marksheet-table thead th:nth-child(2),
+    .marksheet-table thead th:nth-child(3) { text-align: center; }
+    .marksheet-table thead th:nth-child(4) { text-align: center; }
+
+    .marksheet-table tbody tr { border-bottom: 1px solid #e9ecf2; transition: background .12s; }
+    .marksheet-table tbody tr:hover { background: #f5f7fb; }
+    .marksheet-table tbody td {
+      padding: 11px 14px;
+      color: var(--text-dark);
+    }
+    .marksheet-table tbody td:nth-child(2),
+    .marksheet-table tbody td:nth-child(3) { text-align: center; }
+    .marksheet-table tbody td:nth-child(4) { text-align: center; }
+
+    .subject-name { font-weight: 500; }
+    .subject-code { font-size: 11.5px; color: var(--text-light); }
+
+    .grade-a {
+      display: inline-block;
+      background: #e8f0fb;
+      color: #1a3d8f;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 3px;
+      font-size: 13px;
+      letter-spacing: .5px;
+    }
+    .grade-b {
+      display: inline-block;
+      background: #f0f4ff;
+      color: #4a5fa0;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 3px;
+      font-size: 13px;
+      letter-spacing: .5px;
+    }
+    .counted-star {
+      font-size: 10px;
+      color: var(--accent);
+      margin-left: 4px;
+      vertical-align: super;
+    }
+
+    /* Summary row */
+    .marksheet-table tfoot tr { background: #f0f4f9; }
+    .marksheet-table tfoot td {
+      padding: 12px 14px;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--navy);
+      border-top: 2px solid var(--navy);
+    }
+    .counted-note {
+      font-size: 11.5px;
+      color: var(--text-light);
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    /* Result summary */
+    .result-summary {
+      margin: 22px 28px 24px;
+      background: var(--pass-bg);
+      border: 1px solid #aad9b8;
+      border-left: 5px solid var(--pass-green);
+      border-radius: 5px;
+      padding: 18px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: center;
+    }
+    .rs-item { text-align: center; }
+    .rs-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #3a7a55;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .rs-value {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--pass-green);
+    }
+    .rs-divider { width: 1px; height: 44px; background: #aad9b8; }
+    .rs-status {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--pass-green);
+      letter-spacing: 1px;
+    }
+
+    /* ── FOOTER ────────────────────────────────────── */
+    footer {
+      background: var(--navy);
+      border-top: 3px solid var(--accent);
+      padding: 22px 24px;
+      color: rgba(255,255,255,.5);
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+    footer a { color: var(--gold-light); text-decoration: none; }
+    footer strong { color: rgba(255,255,255,.75); }
+    .footer-inner { max-width: 1060px; margin: 0 auto; }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .footer-links a { font-size: 12px; cursor: default; }
+
+    /* ── PRINT STYLES ─────────────────────────────── */
+    @media print {
+      header, .nav-strip, .form-card, .btn-print,
+      .section-title, .section-sub, footer { display: none !important; }
+      body { background: #fff; }
+      .result-section { display: block !important; }
+      .result-card { box-shadow: none; border: 1px solid #ccc; }
+      .result-card-header { background: #0b2545 !important; -webkit-print-color-adjust: exact; }
+      .marksheet-table thead tr { background: #0b2545 !important; -webkit-print-color-adjust: exact; }
+      @page { margin: 1.5cm; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════ HEADER ═══════════════════ -->
+<header>
+  <div class="header-inner">
+
+    <!-- Generic Academic Emblem -->
+    <div class="emblem-wrap">
+      <svg width="92" height="92" viewBox="0 0 92 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="46" cy="46" r="44" fill="#0d2c52" stroke="#c9963a" stroke-width="2.5"/>
+        <circle cx="46" cy="46" r="38" fill="none" stroke="rgba(201,150,58,.4)" stroke-width="1"/>
+        <!-- Flame / torch top -->
+        <ellipse cx="46" cy="22" rx="5" ry="7" fill="#f0d080" opacity=".9"/>
+        <ellipse cx="46" cy="25" rx="3" ry="4" fill="#c9963a"/>
+        <!-- Torch body -->
+        <rect x="44" y="28" width="4" height="14" rx="2" fill="#c9963a"/>
+        <!-- Open book -->
+        <path d="M30 46 Q38 43 46 46 Q54 43 62 46 L62 58 Q54 55 46 58 Q38 55 30 58 Z" fill="none" stroke="#c9963a" stroke-width="1.8" stroke-linejoin="round"/>
+        <line x1="46" y1="46" x2="46" y2="58" stroke="#c9963a" stroke-width="1.5"/>
+        <!-- Laurel left -->
+        <path d="M26 52 Q22 48 24 44 Q26 40 30 42" fill="none" stroke="#c9963a" stroke-width="1.5" stroke-linecap="round"/>
+        <ellipse cx="25" cy="48" rx="3" ry="5" fill="none" stroke="#c9963a" stroke-width="1.2" transform="rotate(-20,25,48)"/>
+        <ellipse cx="27" cy="43" rx="3" ry="5" fill="none" stroke="#c9963a" stroke-width="1.2" transform="rotate(-35,27,43)"/>
+        <!-- Laurel right -->
+        <path d="M66 52 Q70 48 68 44 Q66 40 62 42" fill="none" stroke="#c9963a" stroke-width="1.5" stroke-linecap="round"/>
+        <ellipse cx="67" cy="48" rx="3" ry="5" fill="none" stroke="#c9963a" stroke-width="1.2" transform="rotate(20,67,48)"/>
+        <ellipse cx="65" cy="43" rx="3" ry="5" fill="none" stroke="#c9963a" stroke-width="1.2" transform="rotate(35,65,43)"/>
+        <!-- Stars -->
+        <text x="46" y="72" text-anchor="middle" font-size="6" fill="#f0d080" font-family="serif" letter-spacing="5">★ ★ ★</text>
+        <!-- Outer ring text (simulated as arcs of dots) -->
+        <circle cx="46" cy="46" r="42" fill="none" stroke="rgba(240,208,128,.15)" stroke-width=".5" stroke-dasharray="3 3"/>
+        <!-- "EDUCATION" arc top -->
+        <text font-size="5.2" fill="rgba(240,208,128,.7)" font-family="'DM Sans',sans-serif" font-weight="700" letter-spacing="2.8">
+          <textPath href="#topArc" startOffset="16%">GOVERNMENT OF WEST BENGAL</textPath>
+        </text>
+        <text font-size="5" fill="rgba(240,208,128,.6)" font-family="'DM Sans',sans-serif" letter-spacing="1.6">
+          <textPath href="#botArc" startOffset="22%">VOCATIONAL EDUCATION • 2026</textPath>
+        </text>
+        <defs>
+          <path id="topArc" d="M8,46 A38,38 0 0,1 84,46"/>
+          <path id="botArc" d="M12,52 A38,38 0 0,0 80,52"/>
+        </defs>
+      </svg>
+    </div>
+
+    <div class="header-text">
+      <div class="gov-line">Government of West Bengal</div>
+      <h1>Directorate of Vocational Education &amp; Training</h1>
+      <div class="sub-dept">Department of Technical Education, Training &amp; Skill Development</div>
+      <span class="portal-badge">Vocational Examination Result Portal – 2026</span>
+    </div>
+  </div>
+
+  <div class="header-date-bar">
+    Result Published on: &nbsp;<strong>14 May 2026</strong>
+    &nbsp;&nbsp;|&nbsp;&nbsp; Examination: Higher Secondary (Vocational) &nbsp;&nbsp;|&nbsp;&nbsp; Year: 2026
+  </div>
+</header>
+
+<!-- ═══════════════════ NAV STRIP ═══════════════════ -->
+<nav class="nav-strip">
+  <div class="nav-strip-inner">
+    <a class="active">🏠 Home</a>
+    <a>Results</a>
+    <a>Notifications</a>
+    <a>Mark Sheet</a>
+    <a>Contact</a>
+    <a>Help &amp; FAQ</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════ MAIN ═══════════════════ -->
+<main>
+
+  <!-- Form -->
+  <p class="section-title">Check Your Result</p>
+  <p class="section-sub">Enter your Roll Number and Registration Number exactly as printed on your Admit Card.</p>
+
+  <div class="form-card">
+    <div class="form-card-header">
+      <div class="dot"></div>
+      <span>Higher Secondary (Vocational) – Result 2026 &nbsp;|&nbsp; Batch: 2024–2026</span>
+    </div>
+    <div class="form-card-body">
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Roll Number</label>
+          <input type="text" id="rollInput" placeholder="Enter Roll Number" maxlength="20" autocomplete="off"/>
+        </div>
+        <div class="form-group">
+          <label>Registration Number</label>
+          <input type="text" id="regInput" placeholder="Enter Registration Number" maxlength="20" autocomplete="off"/>
+        </div>
+      </div>
+      <button class="btn-get-result" onclick="fetchResult()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        Get Result
+      </button>
+      <div class="error-box" id="errorBox">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><circle cx="12" cy="16" r=".5" fill="currentColor"/>
+        </svg>
+        <span id="errorMsg">Roll Number or Registration Number not found. Please verify and try again.</span>
+      </div>
+      <div class="form-note">
+        <strong>Note:</strong> Both Roll Number and Registration Number are mandatory. &nbsp;|&nbsp;
+        For technical issues, contact: <strong>wbvocresult@education.wb.gov.in</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Result section -->
+  <div class="result-section" id="resultSection">
+    <p class="section-title">Result Details</p>
+    <p class="section-sub">Your official result for Higher Secondary (Vocational) Examination 2026.</p>
+
+    <div class="result-card">
+      <!-- Card header -->
+      <div class="result-card-header">
+        <div>
+          <div class="rc-title">West Bengal Higher Secondary (Vocational) Examination – 2026</div>
+          <div class="rc-sub">Directorate of Vocational Education &amp; Training, Govt. of West Bengal</div>
+        </div>
+        <button class="btn-print" onclick="window.print()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          Print Result
+        </button>
+      </div>
+
+      <!-- Candidate block -->
+      <div class="candidate-block">
+        <div style="flex:1; min-width:220px;">
+          <div class="candidate-name" id="candName">—</div>
+          <div class="cand-meta">
+            <div class="cand-meta-item">
+              <span>Roll Number</span>
+              <strong id="candRoll">—</strong>
+            </div>
+            <div class="cand-meta-item">
+              <span>Registration Number</span>
+              <strong id="candReg">—</strong>
+            </div>
+            <div class="cand-meta-item">
+              <span>Examination</span>
+              <strong>Higher Secondary (Vocational)</strong>
+            </div>
+            <div class="cand-meta-item">
+              <span>Year</span>
+              <strong>2026</strong>
+            </div>
+            <div class="cand-meta-item">
+              <span>Board</span>
+              <strong>WBSCTE, West Bengal</strong>
+            </div>
+            <div class="cand-meta-item">
+              <span>Stream</span>
+              <strong>Computer Science &amp; Technology</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marksheet -->
+      <div class="marksheet-wrap">
+        <div class="marksheet-label">Statement of Marks</div>
+        <table class="marksheet-table">
+          <thead>
+            <tr>
+              <th style="width:40%">Subject</th>
+              <th style="width:15%">Full Marks</th>
+              <th style="width:20%">Marks Obtained</th>
+              <th style="width:15%">Grade</th>
+              <th style="width:10%"></th>
+            </tr>
+          </thead>
+          <tbody id="marksBody"></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Total (Best 5 Subjects)</td>
+              <td style="text-align:center;" id="totalMarks">—</td>
+              <td colspan="2"></td>
+            </tr>
+          </tfoot>
+        </table>
+        <div class="counted-note">★ Denotes subjects counted in Best 5</div>
+      </div>
+
+      <!-- Summary -->
+      <div class="result-summary" id="resultSummary">
+        <div class="rs-item">
+          <div class="rs-label">Total Marks</div>
+          <div class="rs-value" id="summaryTotal">—</div>
+          <div style="font-size:11px;color:#3a7a55;">out of 500</div>
+        </div>
+        <div class="rs-divider"></div>
+        <div class="rs-item">
+          <div class="rs-label">Percentage</div>
+          <div class="rs-value" id="summaryPct">—</div>
+        </div>
+        <div class="rs-divider"></div>
+        <div class="rs-item">
+          <div class="rs-label">Division</div>
+          <div class="rs-value" id="summaryDiv" style="font-size:16px;">—</div>
+        </div>
+        <div class="rs-divider"></div>
+        <div class="rs-item">
+          <div class="rs-label">Result Status</div>
+          <div class="rs-status">PASS</div>
+        </div>
+      </div>
+
+    </div><!-- /result-card -->
+  </div><!-- /result-section -->
+
+</main>
+
+<!-- ═══════════════════ LOADER ═══════════════════ -->
+<div class="loader-overlay" id="loaderOverlay">
+  <div class="loader-box">
+    <div class="spinner"></div>
+    <p>Fetching your result…</p>
+    <small>Please wait, do not refresh</small>
+  </div>
+</div>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a>Home</a>
+      <a>Results</a>
+      <a>Notifications</a>
+      <a>Help &amp; FAQ</a>
+      <a>Privacy Policy</a>
+      <a>Contact Us</a>
+    </div>
+    <div style="margin-bottom:8px;">
+      <strong>West Bengal Vocational Examination Result Portal 2026</strong><br/>
+      Directorate of Vocational Education &amp; Training &nbsp;|&nbsp; Department of Technical Education, Training &amp; Skill Development
+    </div>
+    <div style="font-size:11.5px; color:rgba(255,255,255,.4); max-width:700px; margin:0 auto;">
+      <strong style="color:rgba(255,255,255,.55);">Disclaimer:</strong> Results published on this portal are for informational purposes only.
+      Candidates are advised to verify their results from their respective institutions.
+      The Government of West Bengal shall not be responsible for any discrepancies arising from typographical errors.
+      For official records, refer to the certified mark sheet issued by the institution.
+    </div>
+    <div style="margin-top:12px; font-size:11px; color:rgba(255,255,255,.3);">
+      © 2026 Government of West Bengal. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════ SCRIPT ═══════════════════ -->
+<script>
+/* ══════════════════════════════════════════════
+   FIXED STUDENT DATA
+   Subject order: Bengali, English, Common, VBPG,
+                  Mathematics, Physics, Chemistry, EnvStudies
+   ══════════════════════════════════════════════ */
+const FIXED_STUDENTS = {
+
+  /* Debjeet Halder — 418/500
+     Best-5: COMN(88) + BEN(85) + ENST(83) + ENG(82) + MTH(80) = 418
+     Grades: COMN-A, BEN-A, ENST-A, ENG-A, MTH-A, PHYS-A, CHEM-B, VBPG-B */
+  '251756110808_241756110810': {
+    name : 'Debjeet Halder',
+    marks: [85, 82, 88, 60, 80, 75, 72, 83]
+  },
+
+  /* Priti Khan — 410/500
+     Best-5: COMN(85) + BEN(84) + VBPG(83) + ENST(80) + MTH(78) = 410
+     Grades: BEN-A, COMN-A, VBPG-A, ENST-A, MTH-A, PHYS-A, CHEM-B, ENG-B */
+  '251756110803_241756110817': {
+    name : 'Priti Khan',
+    marks: [84, 55, 85, 83, 78, 76, 68, 80]
+  },
+
+  /* Kismath Parbeen — 415/500
+     Best-5: PHYS(88) + BEN(85) + COMN(83) + MTH(80) + ENG(79) = 415
+     Grades: BEN-A, ENG-A, COMN-A, VBPG-A, MTH-A, PHYS-A, CHEM-B, ENST-B */
+  '24175611013_251756110111': {
+    name : 'Kismath Parbeen',
+    marks: [85, 79, 83, 76, 80, 88, 63, 56]
+  },
+
+  /* Samir Sarang — 367/500
+     Best-5: ENST(80) + COMN(76) + MTH(72) + BEN(70) + PHYS(69) = 367
+     Grades: BEN-A, COMN-A, MTH-A, ENST-A | ENG-B, VBPG-B, PHYS-B, CHEM-B */
+  '251756110806_241756110814': {
+    name : 'Samir Sarang',
+    marks: [70, 55, 76, 62, 72, 69, 53, 80]
+  }
+
+};
+
+/* ══════════════════════════════════════════════
+   SUBJECTS  (index order must stay fixed)
+   ══════════════════════════════════════════════ */
+const SUBJECTS = [
+  { name: 'Bengali',                  code: 'BEN2', mustPass: false },
+  { name: 'English',                  code: 'ENG2', mustPass: false },
+  { name: 'Common',                   code: 'COMN', mustPass: false },
+  { name: 'Visual Basic Programming', code: 'VBPG', mustPass: false },
+  { name: 'Mathematics',              code: 'MTH2', mustPass: true  },
+  { name: 'Physics',                  code: 'PHYS', mustPass: true  },
+  { name: 'Chemistry',                code: 'CHEM', mustPass: true  },
+  { name: 'Environmental Studies',    code: 'ENST', mustPass: false },
+];
+
+/* ══════════════════════════════════════════════
+   HASHING & RNG
+   ──────────────────────────────────────────────
+   FNV-1a 32-bit — gives extremely different hashes
+   for inputs that differ by even 1 character.
+   Each subject gets its OWN independent seed so
+   no two students ever share the same pattern,
+   even when their totals are similar.
+   ══════════════════════════════════════════════ */
+function fnv1a(str) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;                        // unsigned 32-bit
+}
+
+/* Xorshift32 — fast, good period, uniform output */
+function xorshift32(seed) {
+  let s = seed || 1;
+  return function () {
+    s ^= s << 13;  s >>>= 0;
+    s ^= s >> 17;  s >>>= 0;
+    s ^= s << 5;   s >>>= 0;
+    return s / 0xFFFFFFFF;
+  };
+}
+
+/* One-shot integer in [lo, hi] from a dedicated per-subject seed */
+function seededInt(subjectSeed, lo, hi) {
+  const rng = xorshift32(subjectSeed);
+  rng(); rng();                          // warm up two cycles
+  return lo + Math.floor(rng() * (hi - lo + 1));
+}
+
+/* ══════════════════════════════════════════════
+   MARK GENERATION
+   ──────────────────────────────────────────────
+   Strategy
+   1. Derive a GLOBAL seed from FNV-1a(roll+"§"+reg).
+   2. Derive a SUBJECT seed: FNV-1a(globalSeed + "§" + subjectIndex).
+      → guarantees every subject is independently seeded and
+        completely different across students.
+   3. From the global seed also derive a TARGET total (300–399).
+   4. Generate raw marks in a wide natural range.
+   5. Enforce mustPass (≥ 50) for Maths/Physics/Chemistry.
+   6. Adjust ONLY the non-fixed best-5 marks so the best-5 sum
+      hits the target exactly — without touching mustPass subjects
+      below their safety floor.
+   ══════════════════════════════════════════════ */
+function generateMarks(roll, reg) {
+  const globalSeed = fnv1a(roll + '\xA7' + reg);   // unique per roll+reg pair
+  const globalRng  = xorshift32(globalSeed);
+  globalRng(); globalRng();                          // warm up
+
+  /* --- target best-5 total: 300–399 --- */
+  const target = 300 + Math.floor(globalRng() * 100);
+
+  /* --- per-subject independent raw marks --- */
+  let marks = SUBJECTS.map((s, i) => {
+    // Each subject gets a completely independent seed
+    const subSeed = fnv1a(globalSeed + '\xA7' + i + '\xA7' + i * 7919);
+    // Wide natural range: 28–88
+    let m = seededInt(subSeed, 28, 88);
+    // Enforce mustPass floor
+    if (s.mustPass && m < 50) {
+      const safeSeed = fnv1a(subSeed ^ 0xDEADBEEF);
+      m = seededInt(safeSeed, 50, 70);
+    }
+    return m;
+  });
+
+  /* --- compute current best-5 sum --- */
+  const rankByMark = marks
+    .map((m, i) => ({ m, i }))
+    .sort((a, b) => b.m - a.m);
+
+  const top5 = rankByMark.slice(0, 5);
+  let   best5Sum = top5.reduce((acc, x) => acc + x.m, 0);
+  let   delta    = target - best5Sum;
+
+  /* --- distribute delta across top-5 subjects (clamp to safe range) --- */
+  if (delta !== 0) {
+    // Shuffle top-5 order using another seed so the adjustment itself varies
+    const shuffleSeed = fnv1a(globalSeed ^ 0xCAFEBABE);
+    const shuffleRng  = xorshift32(shuffleSeed);
+    const shuffled    = [...top5].sort(() => shuffleRng() - 0.5);
+
+    for (const { i } of shuffled) {
+      if (delta === 0) break;
+      const floor  = SUBJECTS[i].mustPass ? 50 : 20;
+      const ceiling = 100;
+      const adj    = delta > 0
+        ? Math.min(delta,  ceiling - marks[i])
+        : Math.max(delta, floor   - marks[i]);
+      marks[i] += adj;
+      delta    -= adj;
+    }
+
+    // If any residual delta remains (edge case), absorb into bottom-3
+    if (delta !== 0) {
+      for (const { i } of rankByMark.slice(5)) {
+        if (delta === 0) break;
+        const floor  = SUBJECTS[i].mustPass ? 50 : 20;
+        const ceiling = 100;
+        const adj    = delta > 0
+          ? Math.min(delta,  ceiling - marks[i])
+          : Math.max(delta, floor   - marks[i]);
+        marks[i] += adj;
+        delta    -= adj;
+      }
+    }
+  }
+
+  return marks;
+}
+
+/* ══════════════════════════════════════════════
+   SESSION CACHE  (same input → same output always)
+   ══════════════════════════════════════════════ */
+const cache = {};
+
+function getStudentData(roll, reg) {
+  const key = `${roll}_${reg}`;
+  if (FIXED_STUDENTS[key]) return FIXED_STUDENTS[key];
+  if (!cache[key]) {
+    cache[key] = { name: 'Candidate', marks: generateMarks(roll, reg) };
+  }
+  return cache[key];
+}
+
+/* ══════════════════════════════════════════════
+   HELPERS
+   ══════════════════════════════════════════════ */
+function grade(m)        { return m >= 70 ? 'A' : 'B'; }
+
+function best5Indices(marks) {
+  return marks
+    .map((m, i) => ({ m, i }))
+    .sort((a, b) => b.m - a.m)
+    .slice(0, 5)
+    .map(x => x.i);
+}
+
+function division(total) {
+  if (total >= 400) return 'First Division with Distinction';
+  if (total >= 300) return 'First Division';
+  return 'Second Division';
+}
+
+/* ══════════════════════════════════════════════
+   RENDER RESULT
+   ══════════════════════════════════════════════ */
+function renderResult(roll, reg) {
+  const { name, marks } = getStudentData(roll, reg);
+  const counted = best5Indices(marks);
+  const total   = counted.reduce((s, i) => s + marks[i], 0);
+  const pct     = ((total / 500) * 100).toFixed(2) + '%';
+
+  document.getElementById('candName').textContent = name;
+  document.getElementById('candRoll').textContent = roll;
+  document.getElementById('candReg').textContent  = reg;
+
+  const tbody = document.getElementById('marksBody');
+  tbody.innerHTML = '';
+
+  SUBJECTS.forEach((s, i) => {
+    const isCounted = counted.includes(i);
+    const g         = grade(marks[i]);
+    const tr        = document.createElement('tr');
+    tr.innerHTML = `
+      <td>
+        <span class="subject-name">${s.name}</span>
+        <span class="subject-code">(${s.code})</span>
+      </td>
+      <td style="text-align:center;">100</td>
+      <td style="text-align:center; font-weight:600;">${marks[i]}</td>
+      <td style="text-align:center;">
+        <span class="${g === 'A' ? 'grade-a' : 'grade-b'}">${g}</span>
+      </td>
+      <td style="text-align:center; font-size:13px; color:#c9963a;">
+        ${isCounted ? '★' : ''}
+      </td>`;
+    tbody.appendChild(tr);
+  });
+
+  document.getElementById('totalMarks').textContent   = `${total} / 500`;
+  document.getElementById('summaryTotal').textContent  = total;
+  document.getElementById('summaryPct').textContent    = pct;
+  document.getElementById('summaryDiv').textContent    = division(total);
+}
+
+/* ══════════════════════════════════════════════
+   FETCH RESULT  (called by button)
+   ══════════════════════════════════════════════ */
+function fetchResult() {
+  const roll   = document.getElementById('rollInput').value.trim();
+  const reg    = document.getElementById('regInput').value.trim();
+  const errBox = document.getElementById('errorBox');
+  const errMsg = document.getElementById('errorMsg');
+
+  errBox.classList.remove('show');
+  document.getElementById('resultSection').classList.remove('show');
+
+  if (!roll || !reg) {
+    errMsg.textContent = 'Please enter both Roll Number and Registration Number.';
+    errBox.classList.add('show');
+    return;
+  }
+  if (roll.length < 6 || reg.length < 6) {
+    errMsg.textContent = 'Invalid Roll Number or Registration Number format.';
+    errBox.classList.add('show');
+    return;
+  }
+
+  const loader = document.getElementById('loaderOverlay');
+  loader.classList.add('show');
+
+  const delay = 2000 + Math.random() * 1000;
+  setTimeout(() => {
+    loader.classList.remove('show');
+    renderResult(roll, reg);
+    document.getElementById('resultSection').classList.add('show');
+    document.getElementById('resultSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, delay);
+}
+
+/* Enter-key navigation */
+document.getElementById('rollInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') document.getElementById('regInput').focus();
+});
+document.getElementById('regInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') fetchResult();
+});
+</script>
+</body>
+</html>
